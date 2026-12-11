@@ -4,6 +4,8 @@
 #ifndef _GYRO_H_
 #define _GYRO_H_
 
+#include <stdint.h>
+
 // Initialize the I2C connection to the gyro chip. Returns whether
 // the initialization was successful.
 int gyro_init();

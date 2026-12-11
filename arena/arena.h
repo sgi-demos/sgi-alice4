@@ -1,4 +1,6 @@
 
+#include <stdlib.h>
+
 #define MAXPLAYERS 10
 
 #define PI 3.14159265

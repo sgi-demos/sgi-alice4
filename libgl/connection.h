@@ -2,6 +2,8 @@
 #ifndef __CONNECTION_H__
 #define __CONNECTION_H__
 
+#include <stdint.h>
+
 // GPU emulation over the network
 typedef enum {
     // Graphics commands
